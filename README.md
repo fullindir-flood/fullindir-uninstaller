@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="app_logo.svg" alt="Fullİndir Uninstaller" width="96" />
+</p>
+
 # Fullİndir Uninstaller
 
 Windows 10 ve Windows 11 sistemler için geliştirilmiş; hızlı, hafif ve güvenli bir program kaldırma ve sistem temizleme aracıdır.
