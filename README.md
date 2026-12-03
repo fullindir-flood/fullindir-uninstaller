@@ -1,7 +1,7 @@
 <p align="center">
   <img src="app_logo.svg" alt="Fullİndir Uninstaller" width="96" />
 </p>
-
+<p></p>
 <b>TR</b>
 # Fullİndir Uninstaller
 
