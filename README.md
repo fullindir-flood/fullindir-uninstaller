@@ -2,6 +2,7 @@
   <img src="app_logo.svg" alt="Fullİndir Uninstaller" width="96" />
 </p>
 
+<b>TR</b>
 # Fullİndir Uninstaller
 
 Windows 10 ve Windows 11 sistemler için geliştirilmiş; hızlı, hafif ve güvenli bir program kaldırma ve sistem temizleme aracıdır.
@@ -23,3 +24,27 @@ En güncel kurulum dosyasını [Releases](https://github.com/yusufakpolat-rgb/fu
 
 - Windows 10 veya Windows 11 (32-bit / 64-bit)
 - Yönetici (Administrator) yetkisi (kalıntı ve sistem geneli kaldırma işlemleri için önerilir)
+
+<b>EN</b>
+# Fullİndir Uninstaller
+
+A fast, lightweight, and safe program uninstaller and system cleanup utility designed for Windows 10 and Windows 11.
+
+## Key Features
+
+- **Deep Program Uninstallation:** Uninstalls desktop applications and scans for leftover files, folders, shortcuts, scheduled tasks, and registry entries.
+- **Install Monitor:** Track newly added folders, shortcuts, and registry keys during software installation and clean them all with a single click.
+- **Safe Quarantine & Rollback:** Detected leftovers are moved to a safe quarantine before permanent deletion, allowing easy restoration if needed.
+- **Microsoft Store Apps:** Lists installed UWP / Microsoft Store apps with friendly names and icons for one-click removal.
+- **Startup Manager:** Easily manage programs and tasks that run at Windows startup.
+- **Automatic Updates:** Checks for new releases on startup and via *About → Check for Updates* with SHA-256 verification.
+- **Multi-Language Support:** Supports 21 languages, including English and Turkish.
+
+## Download
+
+You can download the latest installer from the [Releases](https://github.com/fullindir-flood/fullindir-uninstaller/releases/latest) page or via [fullindir.biz](https://fullindir.biz).
+
+## System Requirements
+
+- Windows 10 or Windows 11 (32-bit / 64-bit)
+- Administrator privileges (recommended for leftover cleanup and system-wide uninstallations)
